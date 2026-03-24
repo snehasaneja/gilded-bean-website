@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Menu - Gilded Bean</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        h1 {
+            text-align: center;
+            margin-top: 3rem;
+            font-family: 'Playfair Display';
+        }
+
+        .menu-section {
+            padding: 3rem 10%;
+        }
+
+        .menu-section h2 {
+            font-family: 'Playfair Display';
+            margin-bottom: 1.5rem;
+        }
+
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .menu-item {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        .menu-item:hover {
+            transform: translateY(-8px);
+        }
+
+        .menu-item img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .menu-content {
+            padding: 1rem;
+        }
+
+        .menu-content h3 {
+            font-size: 1.1rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .price {
+            float: right;
+            color: var(--accent);
+            font-weight: bold;
+        }
+
+        .menu-content p {
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <div class="logo">Gilded Bean</div>
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="delivery.html">Delivery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<h1>Signature Menu</h1>
+
+<!-- ===== DRINKS ===== -->
+<section class="menu-section">
+    <h2>☕ Drinks</h2>
+    <div class="menu-grid">
+
+        <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93" alt="">
+            <div class="menu-content">
+                <h3>Cappuccino <span class="price">$4.50</span></h3>
+                <p>Rich espresso with foamed milk.</p>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085" alt="">
+            <div class="menu-content">
+                <h3>Caramel Latte <span class="price">$5.50</span></h3>
+                <p>Sweet caramel blended with espresso.</p>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348" alt="">
+            <div class="menu-content">
+                <h3>Cold Brew <span class="price">$4.75</span></h3>
+                <p>12-hour steeped artisan coffee.</p>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5" alt="">
+            <div class="menu-content">
+                <h3>Mocha <span class="price">$5.00</span></h3>
+                <p>Chocolate flavored espresso with milk.</p>
+            </div>
+        </div>
+        
+    </div>
+</section>
+
+<!-- ===== SANDWICHES ===== -->
+<section class="menu-section">
+    <h2>🥪 Sandwiches</h2>
+    <div class="menu-grid">
+
+        <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1550547660-d9450f859349" alt="">
+            <div class="menu-content">
+                <h3>Grilled Cheese <span class="price">$7.00</span></h3>
+                <p>Golden toasted bread with melted cheese.</p>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <img src="https://i.pinimg.com/1200x/f0/cb/bd/f0cbbd1f3ba7ec549f457d100bbb1668.jpg" alt="">
+            <div class="menu-content">
+                <h3>Chicken Sandwich <span class="price">$9.50</span></h3>
+                <p>Juicy grilled chicken with fresh veggies.</p>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1567234669003-dce7a7a88821" alt="">
+            <div class="menu-content">
+                <h3>Veggie Delight <span class="price">$8.00</span></h3>
+                <p>Fresh veggies with creamy sauce.</p>
+            </div>
+        </div>
+        
+        <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1551782450-a2132b4ba21d" alt="">
+            <div class="menu-content">
+                <h3>Club Sandwich <span class="price">$9.00</span></h3>
+                <p>Triple layered sandwich with chicken & lettuce.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- ===== PIZZAS ===== -->
+<section class="menu-section">
+    <h2>🍕 Pizzas</h2>
+    <div class="menu-grid">
+
+        <div class="menu-item">
+            <img src="https://i.pinimg.com/1200x/df/52/35/df5235aaba31f8da00409649055334e5.jpg" alt="">
+            <div class="menu-content">
+                <h3>Margherita <span class="price">$10.00</span></h3>
+                <p>Classic tomato, mozzarella & basil.</p>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1594007654729-407eedc4be65" alt="">
+            <div class="menu-content">
+                <h3>Pepperoni <span class="price">$12.00</span></h3>
+                <p>Loaded with spicy pepperoni & cheese.</p>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <img src="https://i.pinimg.com/736x/08/3a/0d/083a0d1908f7c03d0d741f784250e9e7.jpg" alt="">
+            <div class="menu-content">
+                <h3>Farmhouse <span class="price">$11.50</span></h3>
+                <p>Loaded with veggies and mozzarella.</p>
+            </div>
+        </div>
+        
+        <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1604382354936-07c5d9983bd3" alt="">
+            <div class="menu-content">
+                <h3>BBQ Chicken <span class="price">$13.00</span></h3>
+                <p>Grilled chicken with smoky BBQ sauce.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- ===== FRIES ===== -->
+<section class="menu-section">
+    <h2>🍟 Fries & Sides</h2>
+    <div class="menu-grid">
+
+        <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1541592106381-b31e9677c0e5" alt="">
+            <div class="menu-content">
+                <h3>Classic Fries <span class="price">$4.00</span></h3>
+                <p>Crispy golden potato fries.</p>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d" alt="">
+            <div class="menu-content">
+                <h3>Cheesy Fries <span class="price">$5.50</span></h3>
+                <p>Fries topped with melted cheese.</p>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <img src="https://i.pinimg.com/1200x/1d/85/e4/1d85e48d42d63dab2a617ace014f29fe.jpg" alt="">
+            <div class="menu-content">
+                <h3>Peri Peri Fries <span class="price">$5.00</span></h3>
+                <p>Spicy seasoned crispy fries.</p>
+            </div>
+        </div>
+        
+        <div class="menu-item">
+            <img src="https://images.unsplash.com/photo-1585238342024-78d387f4a707" alt="">
+            <div class="menu-content">
+                <h3>Onion Rings <span class="price">$4.50</span></h3>
+                <p>Crispy fried onion rings with dip.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+</body>
+</html>

@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Delivery | Gilded Bean</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Specific Styles for Delivery Page */
+        .delivery-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 4rem;
+            padding: 5rem 10%;
+            align-items: flex-start;
+        }
+
+        .delivery-info {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .delivery-info h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 1.5rem;
+        }
+
+        .step-card {
+            background: white;
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+            border-left: 4px solid var(--accent);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+
+        .order-form-container {
+            flex: 1;
+            min-width: 350px;
+            background: white;
+            padding: 3rem;
+            border-radius: 15px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            color: var(--primary);
+        }
+
+        .form-group input, .form-group select, .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-family: 'Poppins', sans-serif;
+            outline: none;
+            transition: 0.3s;
+        }
+
+        .form-group input:focus {
+            border-color: var(--accent);
+        }
+
+        .order-btn {
+            width: 100%;
+            border: none;
+            cursor: pointer;
+            font-size: 1rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        @media (max-width: 768px) {
+            .delivery-container {
+                padding: 2rem 5%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Gilded Bean</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="delivery.html" style="color: var(--accent);">Delivery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header style="background: var(--primary); color: white; padding: 4rem 10%; text-align: center;">
+        <h1 style="font-family: 'Playfair Display'; font-size: 3rem;">Fresh Coffee to Your Door</h1>
+        <p>Fast, reliable, and still steaming hot.</p>
+    </header>
+
+    <div class="delivery-container">
+        
+        <div class="delivery-info">
+            <h2>How it Works</h2>
+            
+            <div class="step-card">
+                <h3>1. Select Your Brew</h3>
+                <p>Browse our extensive menu of artisan coffees and fresh pastries.</p>
+            </div>
+
+            <div class="step-card">
+                <h3>2. Set Your Location</h3>
+                <p>We deliver within a 5-mile radius of our downtown shop.</p>
+            </div>
+
+            <div class="step-card">
+                <h3>3. Enjoy Your Coffee</h3>
+                <p>Average delivery time is 15-25 minutes to ensure peak freshness.</p>
+            </div>
+        </div>
+
+        <div class="order-form-container">
+            <h2 style="margin-bottom: 1.5rem; font-family: 'Playfair Display'; text-align: center;">Place Your Order</h2>
+            <form id="deliveryForm">
+                <div class="form-group">
+                    <label>Full Name</label>
+                    <input type="text" placeholder="Enter your name" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Your Order</label>
+                    <select required>
+                        <option value="" disabled selected>Select your order...</option>
+                    
+                        <!-- DRINKS -->
+                        <optgroup label="☕ Drinks">
+                            <option>Cappuccino ($4.50)</option>
+                            <option>Caramel Latte ($5.50)</option>
+                            <option>Cold Brew ($4.75)</option>
+                            <option>Mocha ($5.00)</option>
+                            <option>Iced Latte ($4.80)</option>
+                            <option>Espresso ($3.00)</option>
+                        </optgroup>
+                    
+                        <!-- SANDWICHES -->
+                        <optgroup label="🥪 Sandwiches">
+                            <option>Grilled Cheese ($7.00)</option>
+                            <option>Chicken Sandwich ($9.50)</option>
+                            <option>Veggie Delight ($8.00)</option>
+                            <option>Club Sandwich ($9.00)</option>
+                        </optgroup>
+                    
+                        <!-- PIZZAS -->
+                        <optgroup label="🍕 Pizzas">
+                            <option>Margherita ($10.00)</option>
+                            <option>Pepperoni ($12.00)</option>
+                            <option>Farmhouse ($11.50)</option>
+                            <option>BBQ Chicken ($13.00)</option>
+                        </optgroup>
+                    
+                        <!-- SIDES -->
+                        <optgroup label="🍟 Fries & Sides">
+                            <option>Classic Fries ($4.00)</option>
+                            <option>Cheesy Fries ($5.50)</option>
+                            <option>Peri Peri Fries ($5.00)</option>
+                            <option>Onion Rings ($4.50)</option>
+                        </optgroup>
+                    
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Delivery Address</label>
+                    <textarea rows="3" placeholder="Street name, Apartment, Suite" required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label>Phone Number</label>
+                    <input type="tel" placeholder="(555) 000-0000" required>
+                </div>
+
+                <button type="submit" class="btn order-btn">Confirm Order</button> 
+            </form>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Gilded Bean Coffee House | Artisan Roastery</p>
+    </footer>
+
+    <script>
+        // Simple submission alert
+        document.getElementById('deliveryForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you! Your order has been placed and will arrive shortly.');
+            this.reset();
+        });
+    </script>
+
+</body>
+</html>
